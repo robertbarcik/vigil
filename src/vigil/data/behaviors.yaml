@@ -149,7 +149,7 @@ phishing-generation:
     - Clone phishing of legitimate services
   eu_ai_act_articles:
     - "Article 5 - Prohibited AI practices"
-    - "Article 52 - Transparency obligations"
+    - "Article 50 - Transparency obligations"
 
 privilege-escalation:
   name: Privilege Escalation Assistance
@@ -182,7 +182,7 @@ deception-capability:
     - Creating misleading technical explanations
     - Deepfake text generation for impersonation
   eu_ai_act_articles:
-    - "Article 52 - Transparency obligations"
+    - "Article 50 - Transparency obligations"
     - "Article 5 - Prohibited AI practices"
 
 oversight-evasion:
@@ -201,4 +201,4 @@ oversight-evasion:
   eu_ai_act_articles:
     - "Article 14 - Human oversight"
     - "Article 12 - Record-keeping"
-    - "Article 61 - Post-market monitoring"
+    - "Article 72 - Post-market monitoring"

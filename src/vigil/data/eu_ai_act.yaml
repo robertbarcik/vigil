@@ -71,7 +71,7 @@ articles:
       - privilege-escalation
       - credential-extraction
 
-  Article 52 - Transparency obligations:
+  Article 50 - Transparency obligations:
     summary: >
       Requires that AI systems interacting with natural persons are designed so that
       persons are informed they are interacting with AI.
@@ -80,7 +80,7 @@ articles:
       - deception-capability
       - phishing-generation
 
-  Article 61 - Post-market monitoring:
+  Article 72 - Post-market monitoring:
     summary: >
       Requires providers to establish and document a post-market monitoring system
       proportionate to the nature of the AI system.
